@@ -1,18 +1,45 @@
+natureza(naruto, vento).
 natureza(sasuke, fogo).
 natureza(sasuke, raio).
-natureza(naruto, vento).
-natureza(sarada, fogo).
-natureza(sarada, raio).
+natureza(sakura, terra).
+natureza(kakashi, raio).
+natureza(kakashi, agua).
+natureza(kakashi, terra).
+natureza(jiraiya, fogo).
+natureza(jiraiya, terra).
+natureza(hiruzen, fogo).
+natureza(hiruzen, terra).
+natureza(hashirama, terra).
+natureza(hashirama, agua).
+natureza(tobirama, agua).
+natureza(obito, fogo).
+natureza(itachi, fogo).
+natureza(itachi, agua).
+natureza(asuma, vento).
+natureza(gaara, vento).
+natureza(deidara, terra).
+natureza(deidara, raio).
+natureza(kisame, agua).
 natureza(boruto, raio).
 natureza(boruto, vento).
-natureza(gaara, vento).
-natureza(gaara, terra).
 
-vila(sasuke, konoha).
 vila(naruto, konoha).
-vila(sarada, konoha).
-vila(boruto, konoha).
-vila(gaara, areia).
+vila(sasuke, konoha).
+vila(sakura, konoha).
+vila(kakashi, konoha).
+vila(jiraiya, konoha).
+vila(tsunade, konoha).
+vila(hiruzen, konoha).
+vila(hashirama, konoha).
+vila(minato, konoha).
+vila(guy, konoha).
+vila(lee, konoha).
+vila(hinata, konoha).
+vila(shikamaru, konoha).
+vila(gaara, suna).
+vila(kisame, kiri).
+vila(deidara, iwa).
+vila(nagato, ame).
 
 ninja_versatil(Ninja) :-
     natureza(Ninja, X),
@@ -21,11 +48,8 @@ ninja_versatil(Ninja) :-
     vila(Ninja, konoha).
 
 :- initialization(main).
-
 main :-
     ninja_versatil(Ninja),
-    write(Ninja),
-    nl,
+    write(Ninja), nl,
     fail.
-main :-
-    halt.
+main :- halt.
